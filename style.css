@@ -39,3 +39,7 @@
 }
 .store-link:is(:hover, :focus-visible) .store-action {color: var(--accent)}
 #experience .timeline-company {font-size: 14px}
+
+a.project-card.store-link {
+    padding: 20px;
+}
